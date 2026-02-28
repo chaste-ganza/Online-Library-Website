@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookly-Upload</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="upload/upload.css">
+</head>
+<body>
+    <div id="change"></div>
+
+    <div class="header">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Library logo" class="logo" style="height: 100%;">
+        </div>
+        <div class="link-container">
+            <a id="index">Home</a>
+            <a id="library">Library</a>
+            <a id="aboutMe">About Us</a>
+            <a id="contact">Contact</a>
+        </div>
+        <div class="header-button-container">
+            <button class="signup-button" id="logoutButton">Logout</button>
+        </div>
+    </div>
+
+    <main class="upload-main">
+        <section class="upload-card">
+            <h1>Upload a Book</h1>
+            <p>Add a new book to the Bookly database.</p>
+
+            <p class="message" id="message"></p>
+
+            <form id="uploadForm" enctype="multipart/form-data" novalidate>
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title" required>
+
+                <label for="author">Author</label>
+                <input type="text" id="author" name="author" required>
+
+                <label for="category">Category</label>
+                <input type="text" id="category" name="category" placeholder="e.g. science-fiction" required>
+
+                <label for="description">Description</label>
+                <textarea id="description" name="description" rows="5" placeholder="Book summary"></textarea>
+
+                <label for="coverImage">Cover Image</label>
+                <input type="file" id="coverImage" name="coverImage" accept="image/*">
+
+                <button type="submit">Upload Book</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="upload/upload.js"></script>
+</body>
+</html>

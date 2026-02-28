@@ -1,0 +1,6 @@
+﻿node_modules/
+data/library.db
+uploads/*
+!uploads/.gitkeep
+config.bat
+node_modules

@@ -1,0 +1,86 @@
+[
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "category": "literary-fiction",
+    "description": "A story about justice, morality, and childhood in the American South.",
+    "image_url": "books image/download - Copy (2).jpg"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "literary-fiction",
+    "description": "A tragic portrait of ambition, wealth, and illusion in the Jazz Age.",
+    "image_url": "books image/download - Copy (19).jpg"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "science-fiction",
+    "description": "A dystopian novel about surveillance, propaganda, and total control.",
+    "image_url": "books image/download - Copy (60).jpg"
+  },
+  {
+    "title": "Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "category": "mystery",
+    "description": "Classic detective cases solved through sharp deduction.",
+    "image_url": "books image/download - Copy (27).jpg"
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "category": "mystery",
+    "description": "A psychological mystery centered on a missing wife and a troubled marriage.",
+    "image_url": "books image/download - Copy (41).jpg"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "science-fiction",
+    "description": "Epic science fiction about power, ecology, and destiny on Arrakis.",
+    "image_url": "books image/download - Copy (45).jpg"
+  },
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "category": "science-fiction",
+    "description": "An astronaut fights to survive alone on Mars.",
+    "image_url": "books image/download - Copy (14).jpg"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "science-tech",
+    "description": "Practical principles for writing maintainable software.",
+    "image_url": "books image/download - Copy (51).jpg"
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Cormen, Leiserson, Rivest, Stein",
+    "category": "science-tech",
+    "description": "A foundational textbook covering major algorithmic techniques.",
+    "image_url": "books image/download - Copy (36).jpg"
+  },
+  {
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "category": "business",
+    "description": "A personal finance perspective on assets, mindset, and wealth.",
+    "image_url": "books image/download - Copy (28).jpg"
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "business",
+    "description": "A guide to building better habits through small consistent actions.",
+    "image_url": "books image/download - Copy (55).jpg"
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "classics",
+    "description": "A classic novel exploring science, responsibility, and humanity.",
+    "image_url": "books image/download - Copy (42).jpg"
+  }
+]

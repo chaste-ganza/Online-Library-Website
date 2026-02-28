@@ -1,26 +1,14 @@
-:root {
-  /* Backgrounds */
+﻿:root {
   --color-bg: #f7f6ff;
   --color-surface: #ffffff;
-
-  /* Text */
   --color-text: #1c1b3a;
   --color-text-muted: #6b6a8a;
-
-  /* Brand / Actions */
-  --color-primary: #ff3b5c;   /* coral red (CTA) */
-  --color-secondary: #4d96ff; /* bright blue */
-  --color-accent: #facc15;    /* warm yellow */
-
-  /* Decorative */
-  --color-purple: #bf5af2;
-  --color-teal: #2dd4bf;
-  --color-green: #86efac;
-
-  --color-border: #e6e6f5;
+  --color-primary: #ff3b5c;
+  --color-secondary: #4d96ff;
+  --color-accent: #facc15;
 }
 
-body{
+body {
     background-color: var(--color-bg);
     margin: 0;
     display: flex;
@@ -28,7 +16,7 @@ body{
     font-family: sans-serif;
 }
 
-.dischange{
+.dischange {
     background-color: var(--color-text);
     height: 100vh;
     width: 100%;
@@ -38,7 +26,7 @@ body{
     z-index: 3;
 }
 
-.left-section{
+.left-section {
     background-color: var(--color-text);
     height: 100vh;
     width: 45vw;
@@ -50,7 +38,7 @@ body{
     z-index: 2;
 }
 
-.right-section{
+.right-section {
     background-color: var(--color-bg);
     height: 100vh;
     width: 55vw;
@@ -61,22 +49,7 @@ body{
     flex-direction: column;
 }
 
-#login{
-    background-color:#ffffff;
-    width:480px;
-    display: flex;
-    flex-direction:column ;
-    justify-content: space-around;
-    border-radius: 20px;
-    height: fit-content;
-    gap: 20px;
-    background-color: rgb(232, 232, 232);
-
-    
-}
-
-
-input[type="text"], input[type="password"],input[type="email"]{
+input[type="text"], input[type="password"], input[type="email"] {
     font-size: 12px;
     height: 18px;
     border-radius: 100px;
@@ -86,49 +59,45 @@ input[type="text"], input[type="password"],input[type="email"]{
     outline: none;
     border: rgba(255, 255, 255, 0) 2px solid;
     transition: 0.2s;
-    
 }
 
-input:focus{
+input:focus {
     border: var(--color-secondary) solid 2px;
 }
 
-
-
-#loginItems{
+#loginItems {
     display: flex;
     flex-direction: column;
 }
 
-label{
+label {
     text-align: left;
     width: 100%;
     font-size: 13px;
     padding: 10px 0 0 0;
 }
-.submit-button{
+
+.submit-button {
     justify-content: center;
     margin: 20px;
     margin-left: 18%;
     width: 250px;
-    height:50px;
+    height: 50px;
     border-radius: 20px;
-    border: 2px solid rgba(99, 108, 232, 0) ;
+    border: 2px solid rgba(99, 108, 232, 0);
     background-color: var(--color-primary);
     color: white;
     font-size: 15px;
     transition: 0.2s;
     box-shadow: 0 0 0 #922234;
-
 }
 
-.submit-button:hover{
+.submit-button:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 0 #922234;
 }
 
-
-form{
+form {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -137,16 +106,14 @@ form{
     border-radius: 20px;
 }
 
-
-.back-button-container{
+.back-button-container {
     position: absolute;
     top: 30px;
     width: 40%;
     z-index: 1;
 }
 
-
-.back-button{
+.back-button {
     outline: none;
     background-color: var(--color-accent);
     border-radius: 20px;
@@ -155,29 +122,38 @@ form{
     height: 50px;
     transition: 0.2s;
     box-shadow: 0 0 0 #80690c;
-
 }
 
-.back-button:hover{
+.back-button:hover {
     transform: translateY(-7px);
     box-shadow: 0 7px 0 #80690c;
 }
 
-.back-button:active{
+.back-button:active {
     transition: 0;
     box-shadow: 0 0 0 #80690c;
     transform: translateY(0);
 }
 
-#loginForm{
+#loginForm {
     width: 400px;
 }
 
-#registrationForm{
+#registrationForm {
     display: none;
 }
 
-a{
-    color: var(--color-primary);
+.form-message {
+    min-height: 24px;
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--color-text-muted);
 }
 
+.form-message.error {
+    color: #b10f2e;
+}
+
+.form-message.success {
+    color: #137333;
+}

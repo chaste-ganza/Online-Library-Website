@@ -1,38 +1,23 @@
-:root {
-  /* Backgrounds */
+﻿:root {
   --color-bg: #f7f6ff;
   --color-surface: #ffffff;
-
-  /* Text */
   --color-text: #1c1b3a;
   --color-text-muted: #6b6a8a;
-
-  /* Brand / Actions */
-  --color-primary: #ff3b5c;   /* coral red (CTA) */
-  --color-secondary: #4d96ff; /* bright blue */
-  --color-accent: #facc15;    /* warm yellow */
-
-  /* Decorative */
-  --color-purple: #bf5af2;
-  --color-teal: #2dd4bf;
-  --color-green: #86efac;
-
+  --color-primary: #ff3b5c;
+  --color-secondary: #4d96ff;
+  --color-accent: #facc15;
   --color-border: #e6e6f5;
 }
 
-
-
-body{
+body {
     margin: 0;
-    height: 100vh;
+    min-height: 100vh;
     width: 100%;
     font-family: 'Segoe UI', 'Open Sans', 'Verdana', sans-serif;
     background-color: var(--color-bg);
 }
 
-
-
-#change{
+#change {
     background-color: var(--color-text);
     height: 100vh;
     width: 100%;
@@ -42,12 +27,7 @@ body{
     z-index: 2;
 }
 
-
-
-
-
-
-.header{
+.header {
     width: 100%;
     height: 11vh;
     display: flex;
@@ -56,14 +36,13 @@ body{
     align-items: center;
 }
 
-.logo-container{
+.logo-container {
     height: 40px;
-    padding: 0px;
     padding: 8px;
     border-radius: 10px;
 }
 
-.link-container{
+.link-container {
     display: flex;
     gap: 3vw;
 }
@@ -74,7 +53,6 @@ a {
   text-decoration: none;
   font-size: 14px;
   transition: transform 0.3s ease;
-  color: var(--color-text);
 }
 
 a::after {
@@ -90,10 +68,6 @@ a::after {
   transition: transform 0.3s ease;
 }
 
-a:active::after{
-    background-color: var(--color-secondary);
-}
-
 a:hover {
   transform: translateY(-1px);
   cursor: pointer;
@@ -103,15 +77,13 @@ a:hover::after {
   transform: scaleX(1);
 }
 
-
-
-.header-button-container{
+.header-button-container {
     width: 160px;
     display: flex;
     justify-content: center;
 }
 
-.signup-button{
+.signup-button {
     background-color: var(--color-primary);
     border-style: none;
     width: 140px;
@@ -122,32 +94,32 @@ a:hover::after {
     font-size: 12px;
     transition: 0.4s;
     box-shadow: 0 0 0 #922234;
-
 }
 
-.signup-button:hover{
+.signup-button:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 0 #922234;
 }
 
-.signup-button:active{
+.signup-button:active {
     transition: 0;
     background-color: var(--color-accent);
     box-shadow: 0 0 0 #80690c;
     transform: translateY(0);
 }
 
-
-
-
-/* ChatGPt codes ----------------------------------------------------------------------------------*/
-
-/* Controls */
 .library-controls {
     display: flex;
     gap: 15px;
     padding: 30px 3vw;
     justify-content: space-between;
+    align-items: center;
+}
+
+.controls-left {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .library-controls input,
@@ -159,19 +131,13 @@ a:hover::after {
     transition: 0.2s;
 }
 
-.library-controls select:focus{
+.library-controls select:focus,
+.library-controls input:focus {
     border: var(--color-accent) 2px solid;
 }
 
-
-
-.library-controls input{
-    width: 300px;
-    transition: 0.3s;
-}
-
-.library-controls input:focus{
-    border: var(--color-accent) 2px solid;
+.library-controls input {
+    width: min(360px, 90vw);
 }
 
 .library-controls button {
@@ -190,15 +156,23 @@ a:hover::after {
     box-shadow: 0 8px 0 #922234;
 }
 
-.library-controls button:active{
+.library-controls button:active {
     transition: 0;
     background-color: var(--color-accent);
     box-shadow: 0 0 0 #80690c;
     transform: translateY(0);
 }
 
+.library-section {
+    padding-bottom: 30px;
+}
 
-/* Books */
+.status-message {
+    margin: 0 30px 20px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
 .books-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -211,37 +185,33 @@ a:hover::after {
     padding: 15px;
     border-radius: 14px;
     text-align: center;
-    height: 250px;
+    min-height: 270px;
     border: var(--color-accent) solid 2px;
     transition: 0.3s;
     max-width: 224px;
+    cursor: pointer;
 }
 
 .book-card p {
     margin-top: 0;
 }
+
 .book-card h3 {
     margin-bottom: 0;
 }
 
-
-.book-card:hover{
-    transform:translateY(-10px)  rotate(-1deg);
+.book-card:hover {
+    transform: translateY(-10px) rotate(-1deg);
     border: var(--color-secondary) 2px solid;
 }
 
-.book-card:active{
-    transition: 0.01s;
-    background-color: var(--color-accent);
-        border: var(--color-accent) 2px solid;
-
+.book-image {
+    width: 100%;
+    max-width: 120px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
 }
-
-.book-image{
-    height: 150px;
-}
-
-
 
 .footer {
     margin-top: 50px;
@@ -257,11 +227,8 @@ a:hover::after {
     color: var(--color-text-muted);
 }
 
-
-
-/* Modal base (hidden) */
 .modal {
-    display: flex; /* keep flex for centering */
+    display: flex;
     justify-content: center;
     align-items: center;
     position: fixed;
@@ -276,20 +243,19 @@ a:hover::after {
     z-index: 50;
 }
 
-/* Modal content animation */
 .modal-content {
     background-color: var(--color-surface);
     padding: 25px;
     border-radius: 14px;
     text-align: center;
     border: 2px solid var(--color-secondary);
-    transform: scale(0.7);
-    transition: transform 0.3s ease;
+    transform: translateY(50px) scale(0.7);
+    opacity: 0;
     max-width: 400px;
     width: 90%;
+    position: relative;
 }
 
-/* Image inside modal */
 .modal-image {
     width: 120px;
     height: 180px;
@@ -299,17 +265,17 @@ a:hover::after {
     border: 2px solid var(--color-secondary);
 }
 
-/* Show modal */
 .modal.show {
     opacity: 1;
     pointer-events: auto;
 }
 
 .modal.show .modal-content {
-    transform: scale(1); /* pop up smoothly */
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    transition: transform 0.4s ease, opacity 0.4s ease;
 }
 
-/* Close button */
 .close {
     position: absolute;
     top: 10px;
@@ -325,25 +291,56 @@ a:hover::after {
     color: var(--color-secondary);
 }
 
-
-.modal-image {
-    width: 120px;       /* adjust size */
-    height: 180px;      /* maintain aspect ratio */
-    object-fit: cover;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    border: 2px solid var(--color-secondary);
+.admin-actions {
+    display: none;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
 }
 
-.modal-content {
-    transform: translateY(50px) scale(0.7);
-    opacity: 0;
+.admin-actions button {
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: 8px;
+    color: var(--color-bg);
+    padding: 8px 12px;
+    cursor: pointer;
 }
 
-.modal.show .modal-content {
-    transform: translateY(0) scale(1);
-    opacity: 1;
-    transition: transform 0.4s ease, opacity 0.4s ease;
+.edit-book-form {
+    display: none;
+    margin-top: 14px;
+    text-align: left;
 }
 
+.edit-book-form input,
+.edit-book-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    border: 2px solid var(--color-border);
+    border-radius: 8px;
+    padding: 8px;
+    outline: none;
+}
 
+.edit-book-form button {
+    width: 100%;
+    background-color: var(--color-secondary);
+    border: none;
+    border-radius: 8px;
+    color: var(--color-bg);
+    padding: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .library-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .library-controls input {
+        width: 100%;
+    }
+}
